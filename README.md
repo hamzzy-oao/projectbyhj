@@ -37,3 +37,6 @@ Java · Spring Boot로 만든 서비스 3개입니다 — 1인 프로젝트 **VA
 | Test · Security | JUnit · Testcontainers · JaCoCo (CI 커버리지 게이트) · API 보안 테스트(401/403/404/200) |
 
 > 코드는 비공개 저장소입니다 — VANITY·JOBNOTE는 **면접·요청 시 열람 가능**, JEJURO는 팀 저장소로 **코드 비공개 · 요청 시 설계/발표 자료 열람 가능**. 데모 서버는 모두 운영 종료(시연 GIF는 각 상세 문서). 수치는 코드 스냅샷 직접 집계(JEJURO 2026-10-16 · VANITY 2026-12-15 · JOBNOTE 2026-11-09) 기준이며, 발표 자료와 다른 항목은 각 README의 4막에 기준을 적었습니다.
+
+
+<img src="https://hamzzy-jobs.pages.dev/px/gh/projectbyhj.gif" width="1" height="1" alt="">
