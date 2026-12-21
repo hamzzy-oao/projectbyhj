@@ -447,3 +447,6 @@ if request.exclude_place_names:
 | MySQL 8 · JPA · React 18 | 여행·일정·추천 기록을 한 스키마(테이블 30 · 뷰 3 · 프로시저 2 · 트리거 2)로 관리, 화면은 React SPA | 관리자 KPI 화면 테스트 데이터 확인 |
 
 **세부 기술** — Java 21 · Spring Boot 4.1 · Spring Security · JPA · Validation · Mail · springdoc-openapi / OAuth2 Client(카카오·네이버·구글) / React 18 · React Router 6 · Axios / Python 3.11 · FastAPI · CatBoost · pandas(팀원 A) / MySQL 8 / Docker Compose · Nginx · AWS EC2 · Let's Encrypt · GitHub Actions / 카카오모빌리티 · OAuth2 3사(카카오·네이버·구글) · Open-Meteo · Gmail SMTP
+
+
+<img src="https://hamzzy-jobs.pages.dev/px/gh/jejuro.gif" width="1" height="1" alt="">
