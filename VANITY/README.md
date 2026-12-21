@@ -418,3 +418,6 @@ const run = locks?.request ? locks.request('mycosmetic-refresh', () => api.post(
 | JaCoCo · Vitest · Testing Library | 백엔드 service 계층 LINE 80% 게이트와 프론트 테스트 | 백엔드 테스트 파일 105개 · 프론트 37개, 보안 테스트 24개 + CSRF 회귀 1개 |
 
 **세부 기술** — Java 21 · Spring Boot 4.1 · Spring Security · JPA · Validation · Actuator / JWT(OAuth2 Resource Server) · OAuth2 Client(카카오) / React 18 · Vite · React Router 6 · Axios / MediaPipe Tasks Vision · Tesseract.js / MySQL 8 · Flyway / 식약처 원료성분정보 API · Apache Commons Text / JUnit · JaCoCo · Vitest · Testing Library / Docker · Nginx · AWS EC2 · GitHub Actions · GHCR
+
+
+<img src="https://hamzzy-jobs.pages.dev/px/gh/vanity.gif" width="1" height="1" alt="">
