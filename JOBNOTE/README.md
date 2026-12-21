@@ -368,3 +368,6 @@ return updated == 1;
 | JWT(jjwt 0.13) · 카카오 로그인 | access·refresh 토큰 재발급, 세션 무효화(`sessions_valid_from`), 소셜 로그인 | 인증 모듈 테스트(`TokenLifecycleTest`, `DoubleSubmitTest`, `SessionSecurityTest` 등) |
 
 **세부 기술** — Java 21 · Spring Boot 4.1 · Spring Security · JPA · Validation · Caffeine / JWT(jjwt 0.13, access·refresh) · 카카오 로그인 / React 19 · Vite · React Router 6 · Axios · Phosphor Icons / MySQL 8 · Flyway / Jsoup · PDFBox 3 / Docker Compose · Nginx · GitHub Actions / 카카오 로컬 · ODsay · 국민연금 · DART
+
+
+<img src="https://hamzzy-jobs.pages.dev/px/gh/jobnote.gif" width="1" height="1" alt="">
